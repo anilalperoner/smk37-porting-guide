@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: The port kit (hardware, update protocol, SLOOP / Felucca)
+    url: https://github.com/genkigenki/fm1-to-smk37
+    about: genkigenki's fm1-to-smk37
+  - name: A starter firmware
+    url: https://github.com/anilalperoner/hello-smk37
+    about: hello-smk37 reads every control; copy it

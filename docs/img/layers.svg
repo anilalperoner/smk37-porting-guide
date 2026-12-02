@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="30" font-size="18" font-weight="bold" fill="#222">What a port is made of</text>
+<rect x="20" y="50" width="860" height="50" rx="6" fill="#3aa676"/>
+<text x="36" y="72" fill="#fff" font-weight="bold" font-size="15">your app</text>
+<text x="36" y="90" fill="#fff">app/ (app.c, dsp/, ui/smk.c behind #if BOARD_SMK37)</text>
+<rect x="20" y="110" width="860" height="50" rx="6" fill="#3b82c4"/>
+<text x="36" y="132" fill="#fff" font-weight="bold" font-size="15">fm1-base  c8e0599</text>
+<text x="36" y="150" fill="#fff">device layer, build.py, installer, host simulator  +  patches/fm1-base 0001–0008</text>
+<rect x="20" y="170" width="860" height="50" rx="6" fill="#8a7fd1"/>
+<text x="36" y="192" fill="#fff" font-weight="bold" font-size="15">felucca-bsp  18eadad</text>
+<text x="36" y="210" fill="#fff">chip and board headers  +  patches/felucca-bsp 0001–0002 (boards/smk37)</text>
+<rect x="20" y="230" width="860" height="50" rx="6" fill="#555555"/>
+<text x="36" y="252" fill="#fff" font-weight="bold" font-size="15">JieLi AC791N</text>
+<text x="36" y="270" fill="#fff">the SMK-37 Pro: 37 keys, 16 pads, 8 knobs, 4 faders, 2 wheels, 18 buttons, LCD</text>
+<text x="20" y="292" fill="#666" font-size="11">BOARD=smk37 selects the SMK parts at every level; without it the FM-1 build comes out byte-identical.</text>
+</svg>

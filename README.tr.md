@@ -18,10 +18,15 @@ stoka dönüş ve yayın.
 1. **[smk37-first-backup](https://github.com/anilalperoner/smk37-first-backup)**: tam flash yedeği. Her şeyden önce.
 2. **[PORTING.tr.md](PORTING.tr.md)**: adım adım rehber.
 3. **[CHECKLIST.tr.md](CHECKLIST.tr.md)**: yayından önce neler test edilir.
+4. **[FAQ.tr.md](FAQ.tr.md)**: yolda karşılaşılan derleme, kurulum ve cihaz sorunları ve çözümleri.
+5. **[hello-smk37](https://github.com/anilalperoner/hello-smk37)**: her kontrolü okuyan bir başlangıç firmware'i.
+   Kendininkine başlamak için kopyala.
 
 SLOOP ya da Felucca fork'u mu? Onların katmanı ve adımları genkigenki'nin
 [fm1-to-smk37](https://github.com/genkigenki/fm1-to-smk37) port kitinde (`docs/03-porting-steps.md`). Donanım ve
 güncelleme protokolü için de referans o kit; bu rehber onun üzerine kurulu.
+
+![Bir portun katmanları](docs/img/layers.svg)
 
 ## Tek ekranda
 

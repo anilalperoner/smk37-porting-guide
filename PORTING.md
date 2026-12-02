@@ -1,6 +1,6 @@
 # Porting an fm1-base firmware to the SMK-37 Pro
 
-**[Türkçe](PORTING.tr.md)** · [README](README.md) · [Checklist](CHECKLIST.md)
+**[Türkçe](PORTING.tr.md)** · [README](README.md) · [Checklist](CHECKLIST.md) · [FAQ](FAQ.md)
 
 This is the way two firmwares were brought to the M-VAVE SMK-37 Pro:
 [CHOPPAH](https://github.com/anilalperoner/choppah-smk37-pro) (someone else's FM-1 app, ported) and
@@ -51,6 +51,8 @@ A copied tree without history: compare `tools/build.py` and the HAL folder with 
 - M-VAVE's `SMK-37 Pro_016.fwsc`, for the way back. It is M-VAVE's file: keep it locally, never in a repository.
 
 **The flash map you must respect**
+
+![SMK-37 Pro flash map](docs/img/flash-map.svg)
 
 | Range | What | Your firmware |
 |---|---|---|
@@ -114,6 +116,8 @@ Builds embed `__DATE__`, so compare on the same day (or rebuild the baseline tha
 
 ## 3. The SMK-37 board layer
 
+![The layers of a port](docs/img/layers.svg)
+
 The layer is two patch series, one for felucca-bsp and one for fm1-base. The newest copy is in YANKI's
 [`patches/`](https://github.com/anilalperoner/yanki-smk37-pro/tree/main/patches): CHOPPAH beta 1's layer plus the
 pad release and the pitch-wheel fixes.
@@ -172,6 +176,10 @@ map, `plat_enc(EN_*)` = K2..K8. The SMK's extras:
 `PLAT_DATA_OK` is always false on the SMK (`0x97000..` is app area there): no FM-1 data windows.
 
 ## 4. The app layer: map the controls
+
+**Starting a new firmware rather than porting one?** Copy [hello-smk37](https://github.com/anilalperoner/hello-smk37):
+the board layer, the build, the tests and an app that reads every control, ready. Its `app/app.c` is also the
+shortest working example of every call below.
 
 Put the SMK code in **one file** (CHOPPAH: `app/ui/smk.c`, 476 lines) behind `#if BOARD_SMK37`, and call into it from
 a few places in the app (input poll, draw, save). Do not spread `BOARD_SMK37` through the app.

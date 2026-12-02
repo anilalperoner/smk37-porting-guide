@@ -1,6 +1,6 @@
 # fm1-base tabanlı bir firmware'i SMK-37 Pro'ya portlamak
 
-**[English](PORTING.md)** · [README](README.tr.md) · [Kontrol listesi](CHECKLIST.tr.md)
+**[English](PORTING.md)** · [README](README.tr.md) · [Kontrol listesi](CHECKLIST.tr.md) · [SSS](FAQ.tr.md)
 
 M-VAVE SMK-37 Pro'ya iki firmware bu yolla getirildi:
 [CHOPPAH](https://github.com/anilalperoner/choppah-smk37-pro) (başkasının FM-1 uygulaması, portlandı) ve
@@ -50,6 +50,8 @@ Geçmişi olmayan, kopyalanmış bir kaynak ağacıysa `tools/build.py` ve HAL k
 - Geri dönüş için M-VAVE'in `SMK-37 Pro_016.fwsc` dosyası. M-VAVE'in dosyası: bilgisayarında tut, asla repoya koyma.
 
 **Uyman gereken flash haritası**
+
+![SMK-37 Pro flash haritası](docs/img/flash-map.svg)
 
 | Aralık | Ne | Firmware'in |
 |---|---|---|
@@ -113,6 +115,8 @@ Derlemeler `__DATE__` içerdiği için karşılaştırmayı aynı gün yap (ya d
 
 ## 3. SMK-37 kart katmanı
 
+![Bir portun katmanları](docs/img/layers.svg)
+
 Katman iki yama serisinden oluşuyor: biri felucca-bsp, biri fm1-base için. En güncel kopya YANKI'nin
 [`patches/`](https://github.com/anilalperoner/yanki-smk37-pro/tree/main/patches) klasöründe: CHOPPAH beta 1'in
 katmanı + pad bırakma ve pitch tekerleği düzeltmeleri.
@@ -171,6 +175,10 @@ FM-1 çağrıları anlamını korur: `plat_keys` = klavye tuşları 5..31, `plat
 SMK'da `PLAT_DATA_OK` hep yanlıştır (orada `0x97000..` uygulama alanı): FM-1'in veri pencereleri yok.
 
 ## 4. Uygulama katmanı: kontrolleri eşle
+
+**Port değil de yeni bir firmware mi yazıyorsun?** [hello-smk37](https://github.com/anilalperoner/hello-smk37)'yi
+kopyala: kart katmanı, derleme, testler ve her kontrolü okuyan bir uygulama hazır. `app/app.c` dosyası aşağıdaki her
+çağrının en kısa çalışan örneği.
 
 SMK kodunu `#if BOARD_SMK37` arkasında **tek bir dosyada** topla (CHOPPAH: `app/ui/smk.c`, 476 satır) ve uygulamanın
 birkaç yerinden çağır (giriş okuma, çizim, kayıt). `BOARD_SMK37`'yi uygulamanın her yerine dağıtma.

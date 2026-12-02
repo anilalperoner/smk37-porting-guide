@@ -1,0 +1,23 @@
+name: Question or correction
+description: Something in the guide is unclear, wrong or out of date, or you are stuck porting a firmware
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which part
+      placeholder: "PORTING.md section 3, the board layer"
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: The firmware you are porting (and its fm1-base commit)
+      placeholder: "https://github.com/... at c8e0599"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what should it say
+      description: Commands and their output help
+      render: text
+    validations:
+      required: true
