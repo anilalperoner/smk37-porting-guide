@@ -21,6 +21,8 @@ Written from two real ports, both running on an SMK-37 Pro:
 4. **[FAQ.md](FAQ.md)**: build, install and device problems met on the way, and their fixes.
 5. **[hello-smk37](https://github.com/anilalperoner/hello-smk37)**: a starter firmware that reads every control. Copy it to
    begin your own.
+6. **[smk37-switch](https://github.com/anilalperoner/smk37-switch)**: move a keyboard between firmwares while you test.
+7. **[awesome-smk37](https://github.com/anilalperoner/awesome-smk37)**: every SMK-37 firmware, tool and document.
 
 SLOOP or Felucca fork? Their layer and steps are in genkigenki's
 [fm1-to-smk37](https://github.com/genkigenki/fm1-to-smk37) port kit (`docs/03-porting-steps.md`). The kit is also the

@@ -21,6 +21,8 @@ stoka dönüş ve yayın.
 4. **[FAQ.tr.md](FAQ.tr.md)**: yolda karşılaşılan derleme, kurulum ve cihaz sorunları ve çözümleri.
 5. **[hello-smk37](https://github.com/anilalperoner/hello-smk37)**: her kontrolü okuyan bir başlangıç firmware'i.
    Kendininkine başlamak için kopyala.
+6. **[smk37-switch](https://github.com/anilalperoner/smk37-switch)**: test ederken klavyeyi firmware'ler arasında geçir.
+7. **[awesome-smk37](https://github.com/anilalperoner/awesome-smk37)**: SMK-37 için bütün firmware'ler, araçlar ve belgeler.
 
 SLOOP ya da Felucca fork'u mu? Onların katmanı ve adımları genkigenki'nin
 [fm1-to-smk37](https://github.com/genkigenki/fm1-to-smk37) port kitinde (`docs/03-porting-steps.md`). Donanım ve
